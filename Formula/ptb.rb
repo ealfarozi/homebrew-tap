@@ -5,13 +5,13 @@
 class Ptb < Formula
   desc "PaperToBillion CLI — data saham BEI dari PTB di terminal"
   homepage "https://papertobillion.com/help?feature=ai-mcp"
-  version "0.4.0"
+  version "0.4.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ealfarozi/ptb-cli/releases/download/v0.4.0/ptb_0.4.0_darwin_amd64.tar.gz"
-      sha256 "b4cff6743d822c52e04a0d00d1ef34e9f8d05ea79dce7b9a6a27e12ee6126423"
+      url "https://github.com/ealfarozi/ptb-cli/releases/download/v0.4.1/ptb_0.4.1_darwin_amd64.tar.gz"
+      sha256 "542efba714072ac2603d9a1491214af05c6e934abfda054175d49df138d2a7f5"
 
       define_method(:install) do
         bin.install "ptb"
@@ -19,8 +19,8 @@ class Ptb < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ealfarozi/ptb-cli/releases/download/v0.4.0/ptb_0.4.0_darwin_arm64.tar.gz"
-      sha256 "3086ab8ed7bf7e3209d1e9117b11e2beaf2298008ac9643ab605b3eaa56a345c"
+      url "https://github.com/ealfarozi/ptb-cli/releases/download/v0.4.1/ptb_0.4.1_darwin_arm64.tar.gz"
+      sha256 "1fe9d0625e07a7d7d1da67814405495bfe0b06f42ba1147c62daefd329cd99ec"
 
       define_method(:install) do
         bin.install "ptb"
@@ -31,16 +31,16 @@ class Ptb < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ealfarozi/ptb-cli/releases/download/v0.4.0/ptb_0.4.0_linux_amd64.tar.gz"
-      sha256 "000b92ea72920c67d5c2fb95161af55a122df29d2ab52dffad47ae9c4450123f"
+      url "https://github.com/ealfarozi/ptb-cli/releases/download/v0.4.1/ptb_0.4.1_linux_amd64.tar.gz"
+      sha256 "4d92bbebacd6bd315074250391af318fc1d6497a053ae748b9e6d5fd7c985852"
       define_method(:install) do
         bin.install "ptb"
         generate_completions_from_executable(bin/"ptb", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ealfarozi/ptb-cli/releases/download/v0.4.0/ptb_0.4.0_linux_arm64.tar.gz"
-      sha256 "8a4bc50e4075b6ec2eb6594221cd3bd941944cdb1a1809e9283e60f6e732f426"
+      url "https://github.com/ealfarozi/ptb-cli/releases/download/v0.4.1/ptb_0.4.1_linux_arm64.tar.gz"
+      sha256 "21f7de0d100d0c28eb2266569d1030e600280af8e11f9040293479fed1c62c3f"
       define_method(:install) do
         bin.install "ptb"
         generate_completions_from_executable(bin/"ptb", "completion")
